@@ -30,7 +30,7 @@ Ahora bien, el cambio no es tan automático como a veces se vende. Ya en 2016 la
 
 **¿Qué buscamos con este trabajo?** Queremos analizar cinco tendencias TIC y su impacto en la educación superior y en la sociedad digital. Hicimos una revisión documental de fuentes publicadas entre 2016 y 2026, con prioridad en informes de organismos internacionales (OCDE, UNESCO), reportes de tendencias (EDUCAUSE) y libros de referencia sobre aprendizaje multimedia y automatización de la enseñanza (Mayer, 2020; Selwyn, 2019). Todas las cifras que presentamos salen directamente de esas fuentes.
 
-![Las cinco tendencias TIC de un vistazo](assets/img/cinco-tendencias-iconos.svg)
+![Las cinco tendencias TIC de un vistazo](figura1-cinco-tendencias.png)
 *Figura 1: Las cinco tendencias que analizamos, con su principal aporte y su principal riesgo. Elaboración propia.*
 
 ---
@@ -39,55 +39,47 @@ Ahora bien, el cambio no es tan automático como a veces se vende. Ya en 2016 la
 
 ### 3.1 Fundamentos Técnicos y Pedagógicos
 
-En lo técnico, las cinco tendencias se apoyan en la misma base: datos que pasan de una plataforma a otra, modelos de lenguaje capaces de entender y producir texto, y servicios en la nube a los que se puede entrar desde la computadora o el celular. Pero tener la tecnología no explica cómo se aprende con ella. Para eso usamos dos marcos de referencia.
+En lo técnico, las cinco tendencias comparten una misma base: datos que pasan de una plataforma a otra, modelos de lenguaje que entienden y producen texto, y servicios en la nube a los que se entra desde la computadora o el celular. Pero tener la tecnología no explica cómo se aprende con ella, por eso nos apoyamos en dos marcos.
 
-El primero es la **teoría del aprendizaje multimedia** de Richard Mayer. Como estudiantes de Diseño de Recursos Multimedia, este marco nos resulta muy cercano: plantea que aprendemos mejor con palabras e imágenes que solo con palabras, siempre que el material no sobrecargue la memoria de trabajo (Mayer, 2020). En otras palabras, un recurso muy llamativo no garantiza nada; si satura al estudiante con estímulos, puede terminar estorbando en lugar de ayudar. Este principio nos sirvió como filtro para revisar cada tendencia.
+El primero es la **teoría del aprendizaje multimedia** de Mayer (2020), muy cercana a nuestra asignatura: aprendemos mejor con palabras e imágenes que solo con palabras, siempre que el recurso no sobrecargue la memoria de trabajo. Un material muy llamativo, si satura, termina estorbando.
 
-El segundo son los **marcos de competencia docente**. La UNESCO explica que con la IA la relación ya no es solo docente–estudiante, sino **docente–IA–estudiante**. Para preparar a los profesores, propone **15 competencias** agrupadas en **cinco dimensiones**: mentalidad centrada en el ser humano, ética de la IA, fundamentos y aplicaciones de la IA, pedagogía con IA e IA para el desarrollo profesional. Además, plantea **tres niveles**: adquirir, profundizar y crear (Miao y Cukurova, 2024). Un dato que nos sorprendió es que, hasta 2022, solo siete países tenían un marco o programa de este tipo para sus docentes. Este marco se complementa con el europeo DigCompEdu, que organiza la competencia digital docente en varias áreas, desde el compromiso profesional hasta el empoderamiento de los estudiantes (Redecker, 2017).
+El segundo es el **marco de competencias en IA para docentes** de la UNESCO, que describe el paso a una relación **docente–IA–estudiante** y propone 15 competencias en cinco dimensiones y tres niveles: adquirir, profundizar y crear (Miao y Cukurova, 2024). Este marco se complementa con el europeo DigCompEdu (Redecker, 2017).
 
-![Ecosistema de tendencias TIC alrededor de la mediación pedagógica](assets/img/ecosistema-tic.svg)
-*Figura 2: Las cinco tendencias giran alrededor de la relación entre estudiante y docente, y todas quedan dentro de un marco de ética, privacidad y equidad. Elaboración propia.*
+![Ecosistema de tendencias TIC alrededor de la mediación pedagógica](figura2-ecosistema.png)
+*Figura 2: Las cinco tendencias giran alrededor de la relación estudiante–docente, dentro de un marco de ética, privacidad y equidad. Elaboración propia.*
 
 ### 3.2 Aplicaciones Prácticas y Herramientas Actuales
 
-En esta sección revisamos cada tendencia con la misma lógica: qué permite hacer, qué dice la evidencia y qué riesgos tiene. Antes de entrar en detalle, la Figura 3 resume la idea que más se repitió en nuestra investigación.
+**IA generativa y tutores adaptativos.** Es la tendencia con más peso: el *Horizon Report 2025* la encontró presente en las seis tecnologías clave para el futuro de la enseñanza (Robert et al., 2025). Los tutores con IA ya pueden conversar, hacer preguntas y cambiar de estrategia según el estudiante (OCDE, 2026). Sin embargo, la OCDE (2026) aclara que **rendir no es lo mismo que aprender**: quien usa un chatbot entrega mejores trabajos, pero no necesariamente aprende más, y delegar el esfuerzo de pensar genera "pereza metacognitiva". Con un propósito pedagógico claro, en cambio, la IA sí mejora el aprendizaje. Según TALIS 2024, el 37 % de los docentes usó IA en su trabajo, el 57 % cree que les ayuda a planificar y el 72 % teme por la integridad académica (OCDE, 2026). Como recuerda Selwyn (2019), automatizar la enseñanza es una decisión social, no un destino inevitable.
 
-![Rendimiento frente a aprendizaje con IA generativa](assets/img/rendimiento-vs-aprendizaje.svg)
-*Figura 3: Con la misma herramienta se puede mejorar el trabajo entregado sin mejorar lo aprendido; la diferencia está en el diseño pedagógico. Elaboración propia a partir de OCDE (2026).*
+![Rendimiento frente a aprendizaje con IA generativa](figura3-rendimiento-vs-aprendizaje.png)
+*Figura 3: La misma herramienta puede mejorar el trabajo entregado sin mejorar lo aprendido. Elaboración propia a partir de OCDE (2026).*
 
-**Inteligencia artificial generativa y tutores adaptativos.** Sin duda, la IA generativa es la tendencia que más se ha hecho sentir. El *Horizon Report 2025* de EDUCAUSE encontró que aparecía, de forma directa o indirecta, en las seis tecnologías y prácticas clave que identificó para el futuro de la enseñanza (Robert et al., 2025). Lo más prometedor son los tutores inteligentes: gracias al diálogo en lenguaje natural, dejan de ser programas rígidos con respuestas predefinidas y se convierten en agentes que hacen preguntas, orientan y cambian de estrategia según lo que necesite el estudiante (OCDE, 2026).
-
-Sin embargo, el *OECD Digital Education Outlook 2026* hace una distinción que nos parece clave: no es lo mismo **rendir** que **aprender**. Los estudiantes que usan chatbots de uso general entregan trabajos de mejor calidad, pero eso no siempre se traduce en aprendizaje. Cuando le pasamos a la IA el esfuerzo de pensar, aparece lo que la OCDE llama "pereza metacognitiva", que a largo plazo puede afectar el desarrollo de habilidades (OCDE, 2026). La buena noticia es que el mismo informe muestra que la IA sí mejora el aprendizaje cuando se usa con un propósito pedagógico claro o cuando el docente rediseña sus actividades pensando en ella.
-
-Los docentes también tienen sentimientos encontrados. Según la encuesta TALIS 2024, citada por la OCDE (2026), el 37 % de los docentes de secundaria baja usó IA en su trabajo y el 57 % opina que les ayuda a preparar o mejorar sus planes de clase. Pero el 72 % cree que puede afectar la integridad académica, porque facilita que un estudiante presente como propio un trabajo hecho por la máquina.
-
-![Percepciones docentes sobre la IA, TALIS 2024](assets/img/docentes-ia-talis2024.svg)
+![Percepciones docentes sobre la IA, TALIS 2024](figura4-docentes-ia.png)
 *Figura 4: Uso y percepciones de la IA entre docentes de secundaria baja. Elaboración propia con datos de OCDE (2026).*
 
-Selwyn (2019) aporta una reflexión que vale la pena tener presente: automatizar la enseñanza no es algo que "simplemente pasa" por el avance tecnológico, sino una decisión que tomamos como sociedad. Por eso, los tutores inteligentes, la analítica del aprendizaje y las decisiones automatizadas deben evaluarse según qué tanto pueden reemplazar de verdad lo social, lo emocional y lo cognitivo que aporta un docente humano.
+**Realidad extendida (XR).** Permite laboratorios virtuales y modelos 3D (zSpace, Sketchfab, SimScale) para practicar sin riesgos ni costos reales. Solo suma si el recurso está bien diseñado y no sobrecarga al estudiante (Mayer, 2020); además, el costo de los equipos puede ampliar la brecha entre instituciones.
 
-**Aprendizaje inmersivo con realidad extendida (XR).** La realidad extendida incluye la realidad virtual, la aumentada y la mixta. Con ella se pueden armar laboratorios virtuales y gemelos digitales donde estudiantes de ciencias, salud o ingeniería practican procedimientos que serían muy caros o peligrosos en la vida real. Herramientas como zSpace, Sketchfab o SimScale permiten manipular modelos en 3D que ayudan a entender conceptos abstractos. Aun así, desde la teoría de Mayer (2020), la inmersión solo suma si el recurso está bien diseñado, controla la carga cognitiva y tiene objetivos claros. A esto hay que agregarle el costo de los equipos, que puede ampliar la brecha entre universidades con más y menos recursos.
+**Microaprendizaje y credenciales digitales.** Las cápsulas cortas y las insignias verificables (Open Badges, Credly) dan flexibilidad para seguir aprendiendo, pero sin un hilo curricular el conocimiento se fragmenta.
 
-**Microaprendizaje, itinerarios modulares y credenciales digitales.** Las profesiones cambian tan rápido que cada vez se usan más las cápsulas cortas de aprendizaje, como videos breves, pódcasts o infografías interactivas, y las rutas de formación flexibles para seguir aprendiendo toda la vida. Las insignias digitales y las microcredenciales verificables, por ejemplo bajo el estándar Open Badges o en plataformas como Credly, permiten demostrar competencias específicas ante un empleador. El reto está en no fragmentar el conocimiento: juntar muchas cápsulas no equivale a una formación completa si no hay un hilo curricular que las conecte.
+**Nube y código abierto.** Herramientas como GitHub o Google Workspace permiten escribir en equipo, llevar control de versiones y publicar de forma abierta. Este artículo es un ejemplo: su historial de *commits* muestra cómo lo construimos como grupo (Figura 5).
 
-**Computación en la nube, colaboración abierta y cultura *open source*.** La nube dejó de ser solo un lugar para guardar archivos y ahora es un espacio para producir en equipo. Plataformas como GitHub, Google Workspace o Hugging Face permiten escribir en conjunto, llevar control de versiones y publicar el conocimiento de forma abierta. Este artículo es un buen ejemplo: el historial de *commits* del repositorio muestra cómo lo fuimos construyendo como grupo y funciona como un portafolio digital que cualquiera puede revisar (ver Figura 5). Los principales riesgos son depender de proveedores externos y manejar bien las licencias y la autoría.
+![Flujo de trabajo del grupo en GitHub](figura5-flujo-github.png)
+*Figura 5: Proceso que seguimos para investigar, redactar y publicar este artículo. Elaboración propia.*
 
-![Flujo de trabajo del grupo en GitHub](assets/img/flujo-github.svg)
-*Figura 5: Proceso que seguimos para investigar, redactar y publicar este artículo con GitHub y GitHub Pages. Elaboración propia.*
+**Ciberseguridad y ética digital.** El 5 % de los ataques de *ransomware* van dirigidos al sector educativo, y pocos programas de formación docente tratan la ciberseguridad (UNESCO, 2023). La UNESCO recomienda validar las herramientas de IA antes de usarlas, proteger los datos y fijar una edad mínima de 13 años para su uso en clase (Miao y Holmes, 2023).
 
-**Ciberseguridad educativa, protección de datos y ética digital.** Mientras más datos manejan las plataformas educativas, más expuestas están. La UNESCO (2023) reporta que el 5 % de los ataques de *ransomware* van dirigidos al sector educativo; sin embargo, pocos programas de formación docente tocan el tema de la ciberseguridad y solo la mitad de los países tiene estándares para desarrollar las competencias TIC del profesorado. A esto se suman los sesgos de los algoritmos, la recolección de datos sensibles de los estudiantes y el aumento del contenido falso o sintético, como los *deepfakes*. Todo esto hace necesario enseñar a verificar fuentes de forma sistemática. En esa línea, la guía de la UNESCO sobre IA generativa en educación recomienda que las instituciones validen estas herramientas antes de usarlas, protejan los datos de los usuarios y establezcan una edad mínima de 13 años para su uso en clase (Miao y Holmes, 2023). La OCDE (2026) insiste en que se necesitan reglas claras sobre privacidad, sesgo y acceso equitativo, y en que las decisiones educativas importantes siempre deben tener supervisión humana.
-
-**¿Y en Panamá?** Panamá dio un paso importante con la Estrategia Nacional de Inteligencia Artificial, elaborada por la Secretaría Nacional de Ciencia, Tecnología e Innovación (SENACYT) con apoyo de Georgia Tech y aprobada en 2026 (SENACYT, 2026). La estrategia busca convertir al país en un centro confiable de innovación en IA en América Latina, apoyándose en infraestructura, talento, ciberseguridad y principios éticos. Para la educación, lo que aprendimos de la evidencia internacional es que todo empieza por los docentes. Si no hay una formación sistemática en las competencias que propone la UNESCO, se corre el riesgo de repetir un error frecuente: comprar tecnología "para tapar un hueco" sin pensar en lo que va a costar a largo plazo (UNESCO, 2023).
+**¿Y en Panamá?** La SENACYT, con apoyo de Georgia Tech, elaboró la Estrategia Nacional de Inteligencia Artificial, aprobada en 2026, que apuesta por el talento, la ciberseguridad y la ética (SENACYT, 2026). Para la educación, la lección es que todo empieza por formar a los docentes; si no, se corre el riesgo de comprar tecnología "para tapar un hueco" (UNESCO, 2023).
 
 ### 3.3 Tabla Comparativa de Impacto Pedagógico
 
 | Dimensión TIC | Ventajas Principales | Desafíos de Implementación | Consideraciones Éticas |
 | :--- | :--- | :--- | :--- |
-| **IA generativa y tutores** | Tutoría por diálogo, retroalimentación al instante y apoyo para planificar clases (OCDE, 2026). | Puede mejorar el trabajo entregado sin mejorar lo aprendido; riesgo de "pereza metacognitiva". | Integridad académica, transparencia de los algoritmos, sesgos y privacidad de datos. |
-| **Realidad extendida (XR)** | Práctica de procedimientos caros o riesgosos sin consecuencias reales; comprensión de modelos 3D. | Costo de los equipos, conectividad y riesgo de sobrecarga cognitiva (Mayer, 2020). | Acceso desigual entre instituciones y accesibilidad para estudiantes con discapacidad. |
-| **Microaprendizaje y credenciales** | Formación flexible y competencias acreditadas de forma verificable. | Conocimiento fragmentado y exceso de microcertificaciones. | Reconocimiento justo y control del estudiante sobre sus propios logros. |
-| **Nube y código abierto** | Trabajo en equipo con historial verificable y portafolios públicos. | Aprender herramientas como Git y depender de proveedores externos. | Reconocer el aporte de cada autor y elegir bien las licencias. |
-| **Ciberseguridad y ética digital** | Ciudadanía digital crítica y protección de la identidad. | Pocos programas docentes incluyen ciberseguridad (UNESCO, 2023). | Protección de datos de menores, sesgos algorítmicos y contenido falso. |
+| **IA generativa y tutores** | Tutoría por diálogo y retroalimentación al instante. | Mejora lo entregado, no siempre lo aprendido. | Integridad académica, sesgos y privacidad. |
+| **Realidad extendida (XR)** | Práctica segura y comprensión de modelos 3D. | Costo de equipos y sobrecarga cognitiva. | Acceso desigual y accesibilidad. |
+| **Microaprendizaje y credenciales** | Formación flexible y verificable. | Conocimiento fragmentado. | Reconocimiento justo de logros. |
+| **Nube y código abierto** | Trabajo en equipo con historial verificable. | Aprender Git y dependencia de proveedores. | Autoría y licencias. |
+| **Ciberseguridad y ética digital** | Ciudadanía digital crítica. | Poca formación docente en el tema. | Datos de menores y contenido falso. |
 
 ---
 
@@ -126,3 +118,4 @@ Secretaría Nacional de Ciencia, Tecnología e Innovación [SENACYT]. (2026). *E
 Selwyn, N. (2019). *Should robots replace teachers? AI and the future of education*. Polity Press.
 
 UNESCO. (2023). *Global education monitoring report 2023: Technology in education: A tool on whose terms?* UNESCO. https://doi.org/10.54676/UZQV8501
+
