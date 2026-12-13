@@ -11,7 +11,7 @@
 
 ## 1. Resumen (Abstract)
 
-En este artículo revisamos cinco tendencias tecnológicas que están cambiando la manera de enseñar y aprender en la universidad: la inteligencia artificial generativa (IAGen) con sus tutores adaptativos, la realidad extendida (XR), el microaprendizaje con credenciales digitales, la nube junto con la cultura de código abierto, y la ciberseguridad con la ética digital. Para el análisis consultamos informes recientes de la OCDE, la UNESCO y EDUCAUSE, además de marcos de competencias para docentes. Lo que más nos llamó la atención fue que la IA generativa puede ayudar a un estudiante a entregar un mejor trabajo sin que eso signifique que aprendió más (OCDE, 2026). También encontramos que todavía hay poca evidencia independiente sobre el impacto real de la tecnología educativa (UNESCO, 2023). Nuestra conclusión es que ninguna de estas herramientas funciona sola: lo que marca la diferencia es el diseño pedagógico que hay detrás y un docente preparado para decidir cuándo usarlas y para qué. Al final comentamos cómo se ve este panorama desde Panamá.
+Este artículo analiza cinco tendencias tecnológicas que están transformando la enseñanza y el aprendizaje en la educación superior: la inteligencia artificial generativa (IAGen) y los tutores adaptativos, la realidad extendida (XR), el microaprendizaje con credenciales digitales, la computación en la nube junto con la cultura de código abierto, y la ciberseguridad con la ética digital. Para el análisis se consultaron informes recientes de la OCDE, la UNESCO y EDUCAUSE, así como marcos de competencias docentes. Entre los hallazgos más relevantes destaca que la IA generativa puede mejorar la calidad de los trabajos que entrega un estudiante sin que ello implique un mayor aprendizaje (OCDE, 2026), y que la evidencia independiente sobre el impacto de la tecnología educativa sigue siendo limitada (UNESCO, 2023). Se concluye que ninguna de estas herramientas genera aprendizaje por sí misma: su efectividad depende del diseño pedagógico que las acompaña y de la preparación del docente para decidir cuándo y con qué propósito utilizarlas. Finalmente, se presenta una breve reflexión sobre el contexto panameño.
 
 **Palabras clave:** inteligencia artificial generativa, diseño de recursos multimedia, realidad extendida, microcredenciales, ciberseguridad educativa, educación superior.
 
@@ -19,19 +19,19 @@ En este artículo revisamos cinco tendencias tecnológicas que están cambiando 
 
 ## 2. Introducción y Contextualización
 
-Hoy casi ninguna universidad se pregunta si va a usar tecnología; la pregunta es cómo y con qué criterio. Durante la primera etapa de digitalización, lo que hicimos en muchas instituciones fue pasar lo mismo de siempre a formato digital: el libro se convirtió en PDF y la clase magistral pasó a Zoom o Teams. Eso cambió el soporte, pero no cambió mucho la forma de aprender.
+En la actualidad, la discusión en las universidades ya no gira en torno a si se debe incorporar la tecnología, sino a cómo hacerlo y con qué criterios. En una primera etapa de digitalización, muchas instituciones se limitaron a trasladar sus prácticas tradicionales al formato digital: el libro impreso se convirtió en PDF y la clase magistral pasó a las plataformas de videoconferencia. Este cambio modificó el soporte, pero no transformó de manera significativa la forma de aprender.
 
-Lo que estamos viviendo ahora es diferente. Las herramientas ya no solo muestran contenido: conversan con el estudiante, le recomiendan qué estudiar, corrigen y hasta generan textos e imágenes. Esto nos obliga a pensar de nuevo qué le toca hacer al estudiante, qué le toca al docente y qué se le puede dejar a la máquina.
+La etapa actual presenta características distintas. Las herramientas ya no se limitan a presentar contenidos: interactúan con el estudiante, recomiendan rutas de estudio, ofrecen retroalimentación y generan textos e imágenes. Esto exige redefinir las funciones que corresponden al estudiante, al docente y a la tecnología.
 
-Ahora bien, el cambio no es tan automático como a veces se vende. Ya en 2016 la OCDE advertía que la educación no se estaba transformando al mismo ritmo que el trabajo o las comunicaciones, y pedía políticas más inteligentes en las que participaran todos los actores (OCDE, 2016). Años después, la UNESCO (2023) encontró que la evidencia seria sobre el valor de la tecnología educativa sigue siendo escasa, que mucha de esa evidencia la producen las mismas empresas que venden los productos y que estos cambian, en promedio, cada 36 meses, más rápido de lo que da tiempo de evaluarlos. Por eso propone que, antes de adoptar cualquier tecnología, nos hagamos cuatro preguntas:
+No obstante, esta transformación no ocurre de manera automática. En 2016, la OCDE ya advertía que la educación no estaba experimentando el mismo nivel de innovación que otros sectores y recomendaba políticas más integrales con la participación de todos los actores (OCDE, 2016). Posteriormente, la UNESCO (2023) señaló que la evidencia rigurosa sobre el valor de la tecnología educativa continúa siendo escasa, que una parte considerable proviene de las mismas empresas que comercializan los productos y que estos se renuevan, en promedio, cada 36 meses, lo que dificulta su evaluación. Por ello, propone analizar cualquier tecnología a partir de cuatro criterios:
 
 > **¿Es apropiada? ¿Es equitativa? ¿Es escalable? ¿Es sostenible?**  
 > — Criterios propuestos por la UNESCO (2023) en el informe *Technology in education: A tool on whose terms?*
 
-**¿Qué buscamos con este trabajo?** Queremos analizar cinco tendencias TIC y su impacto en la educación superior y en la sociedad digital. Hicimos una revisión documental de fuentes publicadas entre 2016 y 2026, con prioridad en informes de organismos internacionales (OCDE, UNESCO), reportes de tendencias (EDUCAUSE) y libros de referencia sobre aprendizaje multimedia y automatización de la enseñanza (Mayer, 2020; Selwyn, 2019). Todas las cifras que presentamos salen directamente de esas fuentes.
+**Objetivo y metodología.** El propósito de este trabajo es analizar cinco tendencias TIC y su impacto en la educación superior y en la sociedad digital. Se realizó una revisión documental de fuentes publicadas entre 2016 y 2026, con prioridad en informes de organismos internacionales (OCDE, UNESCO), reportes de tendencias (EDUCAUSE) y obras de referencia sobre aprendizaje multimedia y automatización de la enseñanza (Mayer, 2020; Selwyn, 2019). Las cifras presentadas provienen directamente de dichas fuentes.
 
 ![Las cinco tendencias TIC de un vistazo](figura1-cinco-tendencias.png)
-*Figura 1: Las cinco tendencias que analizamos, con su principal aporte y su principal riesgo. Elaboración propia.*
+*Figura 1: Las cinco tendencias analizadas, con su principal aporte y su principal riesgo. Elaboración propia.*
 
 ---
 
@@ -39,61 +39,61 @@ Ahora bien, el cambio no es tan automático como a veces se vende. Ya en 2016 la
 
 ### 3.1 Fundamentos Técnicos y Pedagógicos
 
-En lo técnico, las cinco tendencias comparten una misma base: datos que pasan de una plataforma a otra, modelos de lenguaje que entienden y producen texto, y servicios en la nube a los que se entra desde la computadora o el celular. Pero tener la tecnología no explica cómo se aprende con ella, por eso nos apoyamos en dos marcos.
+Desde el punto de vista técnico, las cinco tendencias comparten una base común: la interoperabilidad de datos entre plataformas, los modelos de lenguaje capaces de interpretar y generar texto, y los servicios en la nube accesibles desde distintos dispositivos. Sin embargo, la disponibilidad de la tecnología no explica por sí sola cómo se aprende con ella; por ello, este análisis se apoya en dos marcos de referencia.
 
-El primero es la **teoría del aprendizaje multimedia** de Mayer (2020), muy cercana a nuestra asignatura: aprendemos mejor con palabras e imágenes que solo con palabras, siempre que el recurso no sobrecargue la memoria de trabajo. Un material muy llamativo, si satura, termina estorbando.
+El primero es la **teoría del aprendizaje multimedia** de Mayer (2020), estrechamente vinculada con nuestra asignatura. Esta teoría sostiene que se aprende mejor con palabras e imágenes que solo con palabras, siempre que el recurso no sobrecargue la memoria de trabajo. En consecuencia, un material visualmente atractivo, pero saturado de estímulos, puede obstaculizar el aprendizaje.
 
-El segundo es el **marco de competencias en IA para docentes** de la UNESCO, que describe el paso a una relación **docente–IA–estudiante** y propone 15 competencias en cinco dimensiones y tres niveles: adquirir, profundizar y crear (Miao y Cukurova, 2024). Este marco se complementa con el europeo DigCompEdu (Redecker, 2017).
+El segundo es el **marco de competencias en IA para docentes** de la UNESCO, que describe la transición hacia una relación **docente–IA–estudiante** y propone 15 competencias organizadas en cinco dimensiones y tres niveles de progresión: adquirir, profundizar y crear (Miao y Cukurova, 2024). Este marco se complementa con el modelo europeo DigCompEdu (Redecker, 2017).
 
 ![Ecosistema de tendencias TIC alrededor de la mediación pedagógica](figura2-ecosistema.png)
-*Figura 2: Las cinco tendencias giran alrededor de la relación estudiante–docente, dentro de un marco de ética, privacidad y equidad. Elaboración propia.*
+*Figura 2: Las cinco tendencias se articulan en torno a la relación estudiante–docente, dentro de un marco de ética, privacidad y equidad. Elaboración propia.*
 
 ### 3.2 Aplicaciones Prácticas y Herramientas Actuales
 
-**IA generativa y tutores adaptativos.** Es la tendencia con más peso: el *Horizon Report 2025* la encontró presente en las seis tecnologías clave para el futuro de la enseñanza (Robert et al., 2025). Los tutores con IA ya pueden conversar, hacer preguntas y cambiar de estrategia según el estudiante (OCDE, 2026). Sin embargo, la OCDE (2026) aclara que **rendir no es lo mismo que aprender**: quien usa un chatbot entrega mejores trabajos, pero no necesariamente aprende más, y delegar el esfuerzo de pensar genera "pereza metacognitiva". Con un propósito pedagógico claro, en cambio, la IA sí mejora el aprendizaje. Según TALIS 2024, el 37 % de los docentes usó IA en su trabajo, el 57 % cree que les ayuda a planificar y el 72 % teme por la integridad académica (OCDE, 2026). Como recuerda Selwyn (2019), automatizar la enseñanza es una decisión social, no un destino inevitable.
+**IA generativa y tutores adaptativos.** Es la tendencia de mayor alcance: el *Horizon Report 2025* la identificó en las seis tecnologías y prácticas clave para el futuro de la enseñanza (Robert et al., 2025). Los tutores basados en IA pueden dialogar, formular preguntas y ajustar su estrategia según las necesidades del estudiante (OCDE, 2026). Sin embargo, la OCDE (2026) distingue entre **rendimiento y aprendizaje**: el uso de chatbots de propósito general mejora la calidad de los trabajos entregados, pero no necesariamente el aprendizaje, y delegar el esfuerzo cognitivo puede generar "pereza metacognitiva". En cambio, cuando se utiliza con un propósito pedagógico definido, la IA sí favorece el aprendizaje. De acuerdo con TALIS 2024, el 37 % de los docentes utilizó IA en su trabajo, el 57 % considera que les ayuda a planificar y el 72 % manifiesta preocupación por la integridad académica (OCDE, 2026). Como plantea Selwyn (2019), la automatización de la enseñanza es una decisión social y no un resultado inevitable del avance tecnológico.
 
 ![Rendimiento frente a aprendizaje con IA generativa](figura3-rendimiento-vs-aprendizaje.png)
-*Figura 3: La misma herramienta puede mejorar el trabajo entregado sin mejorar lo aprendido. Elaboración propia a partir de OCDE (2026).*
+*Figura 3: Una misma herramienta puede mejorar el producto entregado sin mejorar el aprendizaje. Elaboración propia a partir de OCDE (2026).*
 
 ![Percepciones docentes sobre la IA, TALIS 2024](figura4-docentes-ia.png)
 *Figura 4: Uso y percepciones de la IA entre docentes de secundaria baja. Elaboración propia con datos de OCDE (2026).*
 
-**Realidad extendida (XR).** Permite laboratorios virtuales y modelos 3D (zSpace, Sketchfab, SimScale) para practicar sin riesgos ni costos reales. Solo suma si el recurso está bien diseñado y no sobrecarga al estudiante (Mayer, 2020); además, el costo de los equipos puede ampliar la brecha entre instituciones.
+**Realidad extendida (XR).** Posibilita laboratorios virtuales y modelos tridimensionales (zSpace, Sketchfab, SimScale) para practicar sin riesgos ni costos reales. Su aporte depende de un diseño adecuado que evite la sobrecarga cognitiva (Mayer, 2020); además, el costo de los equipos puede ampliar la brecha entre instituciones.
 
-**Microaprendizaje y credenciales digitales.** Las cápsulas cortas y las insignias verificables (Open Badges, Credly) dan flexibilidad para seguir aprendiendo, pero sin un hilo curricular el conocimiento se fragmenta.
+**Microaprendizaje y credenciales digitales.** Las cápsulas breves y las insignias verificables (Open Badges, Credly) ofrecen flexibilidad para la formación continua; sin embargo, sin una articulación curricular, el conocimiento tiende a fragmentarse.
 
-**Nube y código abierto.** Herramientas como GitHub o Google Workspace permiten escribir en equipo, llevar control de versiones y publicar de forma abierta. Este artículo es un ejemplo: su historial de *commits* muestra cómo lo construimos como grupo (Figura 5).
+**Nube y código abierto.** Plataformas como GitHub o Google Workspace facilitan la escritura colaborativa, el control de versiones y la publicación abierta. Este artículo constituye un ejemplo, ya que su historial de *commits* documenta el proceso de construcción grupal (Figura 5).
 
 ![Flujo de trabajo del grupo en GitHub](figura5-flujo-github.png)
-*Figura 5: Proceso que seguimos para investigar, redactar y publicar este artículo. Elaboración propia.*
+*Figura 5: Proceso seguido para investigar, redactar y publicar este artículo. Elaboración propia.*
 
-**Ciberseguridad y ética digital.** El 5 % de los ataques de *ransomware* van dirigidos al sector educativo, y pocos programas de formación docente tratan la ciberseguridad (UNESCO, 2023). La UNESCO recomienda validar las herramientas de IA antes de usarlas, proteger los datos y fijar una edad mínima de 13 años para su uso en clase (Miao y Holmes, 2023).
+**Ciberseguridad y ética digital.** El 5 % de los ataques de *ransomware* se dirige al sector educativo, y pocos programas de formación docente abordan la ciberseguridad (UNESCO, 2023). La UNESCO recomienda validar las herramientas de IA antes de su implementación, proteger los datos de los usuarios y establecer una edad mínima de 13 años para su uso en el aula (Miao y Holmes, 2023).
 
-**¿Y en Panamá?** La SENACYT, con apoyo de Georgia Tech, elaboró la Estrategia Nacional de Inteligencia Artificial, aprobada en 2026, que apuesta por el talento, la ciberseguridad y la ética (SENACYT, 2026). Para la educación, la lección es que todo empieza por formar a los docentes; si no, se corre el riesgo de comprar tecnología "para tapar un hueco" (UNESCO, 2023).
+**Contexto panameño.** La SENACYT, con el acompañamiento de Georgia Tech, elaboró la Estrategia Nacional de Inteligencia Artificial, aprobada en 2026, que prioriza el desarrollo de talento, la ciberseguridad y la ética (SENACYT, 2026). En el ámbito educativo, la evidencia internacional indica que el punto de partida debe ser la formación docente; de lo contrario, existe el riesgo de adquirir tecnología para atender necesidades inmediatas sin considerar sus costos a largo plazo (UNESCO, 2023).
 
 ### 3.3 Tabla Comparativa de Impacto Pedagógico
 
 | Dimensión TIC | Ventajas Principales | Desafíos de Implementación | Consideraciones Éticas |
 | :--- | :--- | :--- | :--- |
-| **IA generativa y tutores** | Tutoría por diálogo y retroalimentación al instante. | Mejora lo entregado, no siempre lo aprendido. | Integridad académica, sesgos y privacidad. |
+| **IA generativa y tutores** | Tutoría dialógica y retroalimentación inmediata. | Mejora el producto entregado, no siempre el aprendizaje. | Integridad académica, sesgos y privacidad. |
 | **Realidad extendida (XR)** | Práctica segura y comprensión de modelos 3D. | Costo de equipos y sobrecarga cognitiva. | Acceso desigual y accesibilidad. |
-| **Microaprendizaje y credenciales** | Formación flexible y verificable. | Conocimiento fragmentado. | Reconocimiento justo de logros. |
-| **Nube y código abierto** | Trabajo en equipo con historial verificable. | Aprender Git y dependencia de proveedores. | Autoría y licencias. |
-| **Ciberseguridad y ética digital** | Ciudadanía digital crítica. | Poca formación docente en el tema. | Datos de menores y contenido falso. |
+| **Microaprendizaje y credenciales** | Formación flexible y verificable. | Fragmentación del conocimiento. | Reconocimiento justo de logros. |
+| **Nube y código abierto** | Trabajo colaborativo con historial verificable. | Curva de aprendizaje técnica y dependencia de proveedores. | Autoría y licencias. |
+| **Ciberseguridad y ética digital** | Ciudadanía digital crítica. | Escasa formación docente en el tema. | Protección de datos de menores y contenido falso. |
 
 ---
 
 ## 4. Conclusiones y Prospectiva
 
-1. **Entregar un buen trabajo no es lo mismo que aprender.** La evidencia más reciente muestra que la IA generativa mejora el aprendizaje solo cuando se usa con un propósito pedagógico claro; sin eso, mejora el producto pero no lo que el estudiante realmente aprende (OCDE, 2026). Por eso, al evaluar cualquier tecnología educativa, hay que fijarse en lo que el estudiante aprende y no solo en lo que entrega.
+1. **El rendimiento no equivale al aprendizaje.** La evidencia reciente indica que la IA generativa mejora el aprendizaje únicamente cuando se emplea con un propósito pedagógico claro; de lo contrario, mejora el producto, pero no lo que el estudiante aprende (OCDE, 2026). Por tanto, la evaluación de cualquier tecnología educativa debe centrarse en el aprendizaje logrado y no solo en los resultados entregados.
 
-2. **El docente sigue siendo indispensable, pero su papel cambia.** Las tendencias que revisamos mueven al profesor de "dar la clase" hacia acompañar, diagnosticar, orientar y diseñar experiencias de aprendizaje. Para eso necesita formación seria en IA, ética y ciberseguridad (Miao y Cukurova, 2024; Redecker, 2017) y, como plantea Selwyn (2019), una conversación honesta sobre qué partes de la enseñanza no deberían automatizarse.
+2. **El rol docente se transforma, pero sigue siendo indispensable.** Las tendencias analizadas desplazan al docente de la exposición de contenidos hacia funciones de acompañamiento, diagnóstico, orientación y diseño de experiencias de aprendizaje. Este cambio requiere formación sistemática en IA, ética y ciberseguridad (Miao y Cukurova, 2024; Redecker, 2017) y, como señala Selwyn (2019), una reflexión explícita sobre qué funciones de la enseñanza no deben automatizarse.
 
-3. **Ser alfabetizado digitalmente hoy también es saber dudar.** Con tanto contenido sintético y *deepfakes* circulando, necesitamos aprender a verificar fuentes, detectar sesgos en las respuestas de la IA y cuidar nuestros propios datos. Estas habilidades hay que enseñarlas a propósito; no se puede dar por hecho que ya las tenemos.
+3. **La alfabetización digital incluye el pensamiento crítico.** Ante la proliferación de contenido sintético y *deepfakes*, es necesario desarrollar la capacidad de verificar fuentes, identificar sesgos en las respuestas de la IA y proteger los datos personales. Estas habilidades deben enseñarse de forma intencional.
 
-4. **Adoptar tecnología con criterio, no por moda.** Antes de incorporar una herramienta, cada institución debería preguntarse si es apropiada, equitativa, escalable y sostenible (UNESCO, 2023). Apostar por herramientas abiertas y modelos híbridos ayuda a que la innovación no deje por fuera a quienes tienen menos recursos.
+4. **La adopción tecnológica debe responder a criterios, no a tendencias pasajeras.** Antes de incorporar una herramienta, cada institución debe valorar si es apropiada, equitativa, escalable y sostenible (UNESCO, 2023). El uso de herramientas abiertas y modelos híbridos contribuye a que la innovación no excluya a quienes cuentan con menos recursos.
 
-**Mirando hacia adelante:** creemos que pronto el debate dejará de ser *si* usar IA para enfocarse en *cómo* diseñar tareas, evaluaciones y recursos que la aprovechen sin quitarle al estudiante el esfuerzo de pensar. En Panamá, la Estrategia Nacional de IA abre una buena oportunidad para unir la formación docente, la protección de datos y la investigación educativa local, de manera que las decisiones se tomen con evidencia de nuestra propia realidad.
+**Prospectiva.** Se prevé que el debate se desplace de la pregunta sobre *si* utilizar la IA hacia *cómo* diseñar tareas, evaluaciones y recursos que la integren sin sustituir el esfuerzo cognitivo del estudiante. En Panamá, la Estrategia Nacional de IA representa una oportunidad para articular la formación docente, la protección de datos y la investigación educativa local, de modo que las decisiones se fundamenten en evidencia del propio contexto.
 
 ---
 
