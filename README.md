@@ -1,4 +1,4 @@
-
+# Nuevas Tendencias TIC en la Educación y la Sociedad Digital
 # Del recurso digital a la experiencia de aprendizaje: cinco tendencias TIC que están cambiando la educación superior
 
 **Grupo:** Pulse Interactive — Diseño de recursos dinámicos y participativos  
